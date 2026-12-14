@@ -1,0 +1,5 @@
+feature,median_stay,median_churn,skew,mannwhitney_p,rank_biserial
+tenure,38.0,10.0,0.2395,0.0,-0.4797
+MonthlyCharges,64.425,79.65,-0.2205,0.0,0.2416
+TotalCharges,1679.525,703.55,0.9632,0.0,-0.3007
+NumAddOns,2.0,2.0,0.4521,0.0,-0.0768
