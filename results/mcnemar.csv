@@ -1,0 +1,4 @@
+pair,only_first_correct,only_second_correct,mcnemar_p
+KNN vs Logistic Regression,27,51,0.0092
+KNN vs Random Forest,31,34,0.8041
+Logistic Regression vs Random Forest,59,38,0.0423

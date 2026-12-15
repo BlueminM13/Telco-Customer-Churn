@@ -1,0 +1,10 @@
+comparison,metric,observed_diff,ci_low,ci_high,excludes_zero
+KNN - Logistic Regression,ROC-AUC,-0.0061,-0.012,0.0002,False
+KNN - Logistic Regression,F1,-0.0072,-0.0256,0.0117,False
+KNN - Logistic Regression,Recall,0.0321,0.0079,0.059,True
+KNN - Random Forest,ROC-AUC,-0.0038,-0.0092,0.0023,False
+KNN - Random Forest,F1,-0.0039,-0.0209,0.0139,False
+KNN - Random Forest,Recall,-0.0053,-0.0312,0.0208,False
+Logistic Regression - Random Forest,ROC-AUC,0.0023,-0.0034,0.0081,False
+Logistic Regression - Random Forest,F1,0.0034,-0.0179,0.0243,False
+Logistic Regression - Random Forest,Recall,-0.0374,-0.0669,-0.0105,True
