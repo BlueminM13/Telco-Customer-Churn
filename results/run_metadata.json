@@ -1,0 +1,8 @@
+{
+  "random_state": 42,
+  "thresholds": {
+    "KNN": 0.38000000000000006,
+    "Logistic Regression": 0.37000000000000005,
+    "Random Forest": 0.5600000000000002
+  }
+}
