@@ -1,0 +1,25 @@
+feature_set,model,cv_auc_mean,cv_auc_std
+A_all_cleaned_features,LR,0.8461,0.0125
+A_all_cleaned_features,KNN,0.8363,0.0078
+A_all_cleaned_features,RF,0.8447,0.0108
+A2_drop_gender,LR,0.8463,0.0125
+A2_drop_gender,KNN,0.8327,0.0097
+A2_drop_gender,RF,0.8437,0.0112
+B_drop_gender+LogTenure (FINAL),LR,0.8504,0.0116
+B_drop_gender+LogTenure (FINAL),KNN,0.838,0.0091
+B_drop_gender+LogTenure (FINAL),RF,0.8438,0.0108
+C_+TenureBand,LR,0.848,0.0113
+C_+TenureBand,KNN,0.8369,0.0109
+C_+TenureBand,RF,0.8449,0.0112
+D_+NumAddOns+AutoPay,LR,0.8463,0.0125
+D_+NumAddOns+AutoPay,KNN,0.832,0.0101
+D_+NumAddOns+AutoPay,RF,0.8435,0.0106
+E_+PriceDelta,LR,0.8457,0.0126
+E_+PriceDelta,KNN,0.8318,0.0097
+E_+PriceDelta,RF,0.8426,0.009
+F_drop_TotalCharges (VIF=10),LR,0.8451,0.0121
+F_drop_TotalCharges (VIF=10),KNN,0.832,0.0093
+F_drop_TotalCharges (VIF=10),RF,0.8442,0.0087
+G_drop_gender+PhoneService,LR,0.8464,0.0127
+G_drop_gender+PhoneService,KNN,0.8322,0.0098
+G_drop_gender+PhoneService,RF,0.8442,0.0107
