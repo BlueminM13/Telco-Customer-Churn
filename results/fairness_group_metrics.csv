@@ -1,0 +1,9 @@
+attribute,group,n,base_churn_rate,selection_rate,TPR,FPR,precision,AUC
+gender,Female,687,0.281,0.325,0.689,0.182,0.596,0.843
+gender,Male,722,0.251,0.317,0.707,0.187,0.559,0.854
+SeniorCitizen,Not senior,1187,0.233,0.272,0.659,0.155,0.563,0.85
+SeniorCitizen,Senior,222,0.441,0.581,0.806,0.403,0.612,0.784
+Partner,No,736,0.337,0.431,0.762,0.262,0.596,0.827
+Partner,Yes,673,0.187,0.201,0.571,0.115,0.533,0.856
+Dependents,No,978,0.31,0.398,0.743,0.243,0.578,0.836
+Dependents,Yes,431,0.165,0.146,0.507,0.075,0.571,0.853

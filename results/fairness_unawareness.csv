@@ -1,0 +1,3 @@
+variant,auc,f1
+With SeniorCitizen (final model),0.8484,0.632
+Without SeniorCitizen (unawareness),0.8474,0.6277
